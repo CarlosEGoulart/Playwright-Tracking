@@ -9,7 +9,7 @@ Nesta entrega inicial todas as especificações estão em **Rascunho** (aguardan
 
 | # | Especificação | Objetivo | Dependências | spec.md | plan.md | Estado |
 |---|---------------|----------|--------------|---------|---------|--------|
-| 001 | [estrutura-AGENTS](./001-estrutura-AGENTS/) | Revisar e validar a estrutura SDD criada nesta etapa (AGENTS.md, .agents/, specs/) | — | [spec.md](./001-estrutura-AGENTS/spec.md) | [plan.md](./001-estrutura-AGENTS/plan.md) | Rascunho |
+| 001 | [estrutura-AGENTS](./001-estrutura-AGENTS/) | Revisar e validar a estrutura SDD criada nesta etapa (AGENTS.md, .agents/, specs/) | — | [spec.md](./001-estrutura-AGENTS/spec.md) | [plan.md](./001-estrutura-AGENTS/plan.md) | Validada |
 | 002 | [ambiente-virtual-python](./002-ambiente-virtual-python/) | Configurar e verificar o ambiente local: SO, Python, venv, dependências, Chromium | 001 | [spec.md](./002-ambiente-virtual-python/spec.md) | [plan.md](./002-ambiente-virtual-python/plan.md) | Rascunho |
 | 003 | [leitura-e-validacao-tsw](./003-leitura-e-validacao-tsw/) | Ler e validar cabeçalhos, status e identificadores da Planilha TSW (cópias, sem gravação) | 002 | [spec.md](./003-leitura-e-validacao-tsw/spec.md) | [plan.md](./003-leitura-e-validacao-tsw/plan.md) | Rascunho |
 | 004 | [playwright-codegen-hapag-lloyd](./004-playwright-codegen-hapag-lloyd/) | Gravar sessão gráfica da Hapag-Lloyd (busca, seleção de container, leitura de eventos) e validar em headless | 002 | [spec.md](./004-playwright-codegen-hapag-lloyd/spec.md) | [plan.md](./004-playwright-codegen-hapag-lloyd/plan.md) | Rascunho |

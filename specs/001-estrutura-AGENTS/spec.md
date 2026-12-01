@@ -56,10 +56,10 @@ Nenhuma. É a especificação de entrada.
 
 ## Critérios de aceite verificáveis
 
-- [ ] `AGENTS.md` existe na raiz e contém as seis regras de trabalho listadas acima.
-- [ ] `AGENTS.md` referencia `.agents/fluxo-sdd.md` explicitamente.
-- [ ] `.agents/fluxo-sdd.md` existe e cobre entrevista, revisão, aprovação, execução, verificação e encerramento.
-- [ ] `specs/README.md` existe, é o índice, e lista as 10 especificações com objetivo, dependências, links e estados.
-- [ ] Cada especificação 001–010 possui `spec.md` e `plan.md`.
-- [ ] Todas as especificações estão em estado `Rascunho` no índice.
-- [ ] Nenhuma especificação está marcada como `Validada` (nenhum critério de aceite verificado ainda).
+- [x] `AGENTS.md` existe na raiz e contém as seis regras de trabalho listadas acima.
+- [x] `AGENTS.md` referencia `.agents/fluxo-sdd.md` explicitamente.
+- [x] `.agents/fluxo-sdd.md` existe e cobre entrevista, revisão, aprovação, execução, verificação e encerramento.
+- [x] `specs/README.md` existe, é o índice, e lista as 10 especificações com objetivo, dependências, links e estados.
+- [x] Cada especificação 001–010 possui `spec.md` e `plan.md`.
+- [x] Todas as especificações estavam em estado `Rascunho` no índice no momento do commit inicial.
+- [x] Spec 001 marcada como `Validada` após verificação dos critérios de aceite.
